@@ -37,6 +37,7 @@
 
 | Projeto | Descrição |
 |---|---|
+| 🍷 [**fruttino-andino-ecommerce**](https://github.com/nnascimento-l/fruttino-andino-ecommerce) | E-commerce full-stack de vinho frutal chileno, evoluído da parceria entre Fatec SBC e Duoc UC (Chile) para uma arquitetura completa com API Node.js/Express na Vercel e banco PostgreSQL no Neon. Inclui verificação de maioridade (18+), LGPD, consulta de CEP e fluxo completo de cadastro e pedidos simulados. [Ver site](https://fruttino-andino-ecommerce.vercel.app) |
 | 🛒 [**economarket**](https://github.com/nnascimento-l/economarket) | Comparador de preços de supermercado com lista de compras, cálculo de orçamento limite e suporte a PWA no navegador. [Ver site](https://economarket.vercel.app) |
 | 👑 [**Imperio-WP-Theme**](https://github.com/nnascimento-l/Imperio-WP-Theme) | Migração do site estático do Império Russo para WordPress, com tema próprio, personalização via Astra, menus multinível, carrossel de publicações e formulário de passaporte. [Ver site](https://imperiorusso.org) |
 | 📈 [**Analise-Interesse-Cursos-SENAI**](https://github.com/nnascimento-l/Analise-Interesse-Cursos-SENAI) | Dashboard interativo em Power BI que analisa o interesse em cursos do SENAI, com painéis por curso, unidade, patrimônio e alunos. |
