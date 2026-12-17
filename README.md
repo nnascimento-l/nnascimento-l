@@ -41,7 +41,7 @@
 | 🍽️ [**quadro-de-refeicoes**](https://github.com/nnascimento-l/quadro-de-refeicoes) | Planejador semanal de refeições e marmitas para organizar o cardápio da semana com foco em rotina e praticidade. [Ver site](https://quadro-de-refeicoes.vercel.app/) |
 | 👑 [**Imperio-WP-Theme**](https://github.com/nnascimento-l/Imperio-WP-Theme) | Migração do site estático do Império Russo para WordPress, com tema próprio, personalização via Astra, menus multinível, carrossel de publicações e formulário de passaporte. [Ver site](https://imperiorusso.org) |
 | 📈 [**Analise-Interesse-Cursos-SENAI**](https://github.com/nnascimento-l/Analise-Interesse-Cursos-SENAI) | Dashboard interativo em Power BI que analisa o interesse em cursos do SENAI, com painéis por curso, unidade, patrimônio e alunos. |
-| 🏁 [*F1-Digital-Sticker-Album*](https://github.com/nnascimento-l/F1-Digital-Sticker-Album) | Álbum digital interativo de figurinhas da Fórmula 1, com livro folheável em 3D e tema claro/escuro. Feito durante a Imersão Alura. [Ver site](https://f1-digital-sticker-album.vercel.app) |
+| 🏁 [***F1-Digital-Sticker-Album**](https://github.com/nnascimento-l/F1-Digital-Sticker-Album) | Álbum digital interativo de figurinhas da Fórmula 1, com livro folheável em 3D e tema claro/escuro. Feito durante a Imersão Alura. [Ver site](https://f1-digital-sticker-album.vercel.app) |
 
 ---
 
